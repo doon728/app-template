@@ -1,0 +1,7 @@
+industry: healthcare
+tool_gateway:
+  name: healthcare-tool-gateway
+  mode: external_shared
+  endpoint: TBD
+app_name: app-template
+agents: []
